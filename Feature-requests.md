@@ -17,3 +17,5 @@
     - stopped when a team "buzzes in"
     - restarted after wrong answer
     - all manual until we can get fancy and add buzzers :smile: 
+
+* Use Bootstrap.js modals? (Just to show off Boostrap some more)
