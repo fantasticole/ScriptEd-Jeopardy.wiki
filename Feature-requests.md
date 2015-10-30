@@ -1,8 +1,10 @@
 (Not opening issues until we decide which of these we need)
 
 * More animations
+    - At the beginning of a round:
+        * Animating dollar values (5 at a time, at random, over 2 seconds)
+        * Showing each category name full screen one at a time
     - Opening/closing clues
-    - Showing each category at the beginning of a round
     - Opening/closing scoreboard
 * Additional rounds
     - Double Jeopardy
