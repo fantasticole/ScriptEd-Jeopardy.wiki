@@ -1,5 +1,10 @@
 (Not opening issues until we decide which of these we need)
-
+* Change answering flow
+     - Each team has a BUZZ button
+     - Click someone's buzz button, then it changes to right/wrong
+     - If they get it right, done
+     - If wrong, the others get their buzz buttons back
+     - and so on...
 * More animations
     - At the beginning of a round:
         * Animating dollar values (5 at a time, at random, over 2 seconds)
